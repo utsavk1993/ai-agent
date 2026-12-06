@@ -27,3 +27,7 @@ playwright-report/
 
 # OS
 .DS_Store
+
+# Local learning notes (not part of the repo)
+plan.md
+docs/

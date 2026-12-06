@@ -2,8 +2,7 @@
 
 A chat agent built from scratch, one small step at a time, as a hands-on way to
 learn how production AI agents work: tool calling, the agent loop, tracing,
-evals, memory, RAG, guardrails and deployment. The full roadmap is in
-[plan.md](plan.md).
+evals, memory, RAG, guardrails and deployment.
 
 **Status:** active learning project. **Phase 0 is done:** the chat app works
 end to end, but the "agent" only echoes your message back. Phase 1 connects a
@@ -48,7 +47,6 @@ frontend/           Next.js + React + Tailwind
   src/components/   ChatApp (state), Sidebar, ChatWindow, MessageInput, MessageBubble
   src/lib/          API client and the Server-Sent Events parser
   e2e/              Playwright tests
-docs/               Lesson notes
 docker-compose.yml  Postgres with pgvector
 ```
 
